@@ -16,7 +16,7 @@ Code with output:
 a. Report which K is the best using the elbow method.
 b. Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)
 
-Approach: we applied k-means on the stock-data and the output is vizualized
+Approach: we applied k-means on the stock-data and the output is visualized
 
 Code and output: 
 ![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/2.png)
@@ -46,7 +46,7 @@ Code and Output:
 
 (4)  Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
 
-Approach: We applied multiple regression on the diabetes data set and also evaluated using RMSE and R2 and the results can be seen as folows
+Approach: We applied multiple regression on the diabetes data set and also evaluated using RMSE and R2 and the results can be seen as follows
 
 Code and Output:
 ![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/4.png)
