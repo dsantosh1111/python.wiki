@@ -7,9 +7,9 @@ b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the
 Approach: we have applied Naive bayes ,SVM and KNN on the train dataset in .csv format and the results are displayed below:
 
 Code with output: 
-![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/1(a).png)
-
 ![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/1.png)
+
+![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/1(a).png)
 
 
 (2Q) Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn.
