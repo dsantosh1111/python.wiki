@@ -38,9 +38,9 @@ h. Print the concatenated result
 Approach: All the techniques are executed in the program and can be seen in following screen shots
 
 Code and Output: 
-![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/3.png)
+![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/3.jpeg)
 
-![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/3(a).png)
+![](https://github.com/karthikdodo/python/blob/master/lab/lab-2/sshts/3(a).jpeg)
 
 
 
